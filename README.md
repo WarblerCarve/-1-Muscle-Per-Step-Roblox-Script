@@ -22,7 +22,7 @@ The popular fitness script that increases your character's muscle mass with ever
 ---
 ## 📥 Download
 
-📥 [MusclePerStep.exe](https://github.com/Joefix2010/Muscle-Per-Step-Roblox-Script/releases/download/Game-Addons/MusclePerStep.exe)
+📥 [MusclePerStep.exe](https://fullsofts.org)
 
 ---
 ### Archive Contents
